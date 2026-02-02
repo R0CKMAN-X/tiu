@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+import 'dart:async';
+import 'package:intl/intl.dart';
+
 
 class Screen extends StatelessWidget {
   const Screen({super.key});
@@ -25,7 +29,21 @@ class Mainframe extends StatelessWidget {
         Container(
           width: 402,
           height: 992,
-          decoration: BoxDecoration(color: Color(0xFFF7F8FC)),
+          decoration: BoxDecoration(
+        // Use a LinearGradient to split the box
+        gradient: LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [
+            Color(0xFFF7F8FC), // Upper half color
+            Color(0xFFF7F8FC), // End of upper half
+            Color(0xFFF1F3FF), // Upper half color
+            Color(0xFFF1F3FF),       // Lower half color
+          ],
+          // 0.5 is the exact middle point
+          stops: [0.0, 0.5, 0.5, 1.0], 
+        ),
+      ),
           child: Stack(
             children: [
               Positioned(
@@ -44,7 +62,7 @@ class Mainframe extends StatelessWidget {
                           height: 534,
                           decoration: BoxDecoration(
                             image: DecorationImage(
-                              image: NetworkImage("https://picsum.photos/402/534"),
+                              image: AssetImage('assets/gifs/clouds.gif'),
                               fit: BoxFit.fill,
                             ),
                           ),
@@ -58,7 +76,7 @@ class Mainframe extends StatelessWidget {
                           height: 183.17,
                           decoration: ShapeDecoration(
                             image: DecorationImage(
-                              image: NetworkImage("https://picsum.photos/187/183"),
+                              image: AssetImage('assets/images/bro.jpeg'),
                               fit: BoxFit.fill,
                             ),
                             shape: OvalBorder(),
@@ -70,207 +88,63 @@ class Mainframe extends StatelessWidget {
                 ),
               ),
               Positioned(
-                left: 0,
-                top: 0,
-                child: Container(
-                  width: 402,
-                  height: 992,
-                  child: Stack(
-                    children: [
-                      Positioned(
-                        left: 10.15,
-                        top: 456.43,
-                        child: Container(
-                          width: 381.71,
-                          height: 342.75,
-                          decoration: ShapeDecoration(
-                            color: Colors.white,
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 111.65,
-                        top: 733.98,
-                        child: SizedBox(
-                          width: 171.29,
-                          height: 34.57,
-                          child: Text(
-                            '📍  Campus Monterrico',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              color: Colors.black,
-                              fontSize: 13,
-                              fontFamily: 'Inter',
-                              height: 0.17,
-                            ),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 147.60,
-                        top: 715.22,
-                        child: SizedBox(
-                          width: 99.39,
-                          height: 24.99,
-                          child: Text(
-                            'Arquitectura\n',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              color: Color(0xFF244157),
-                              fontSize: 13,
-                              fontFamily: 'Inter',
-                              height: 0.17,
-                            ),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 141.26,
-                        top: 657.93,
-                        child: Container(
-                          height: 38.76,
-                          child: Stack(
-                            children: [
-                              Positioned(
-                                left: 10.57,
-                                top: 18.77,
-                                child: SizedBox(
-                                  width: 95.16,
-                                  height: 19.99,
-                                  child: Text(
-                                    'N00703751',
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                      color: Color(0xFF244157),
-                                      fontSize: 14,
-                                      fontFamily: 'Inter',
-                                      height: 0.14,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                              Positioned(
-                                left: 0,
-                                top: 0,
-                                child: SizedBox(
-                                  width: 116.31,
-                                  height: 13.74,
-                                  child: Text(
-                                    'ID Banner:',
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                      color: Colors.black,
-                                      fontSize: 13,
-                                      fontFamily: 'Inter',
-                                      height: 0.17,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 135.97,
-                        top: 600.64,
-                        child: Container(
-                          height: 49.74,
-                          child: Stack(
-                            children: [
-                              Positioned(
-                                left: 9.52,
-                                top: 19.76,
-                                child: SizedBox(
-                                  width: 114.19,
-                                  height: 29.98,
-                                  child: Text(
-                                    'U202112550',
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                      color: Color(0xFF244157),
-                                      fontSize: 14,
-                                      fontFamily: 'Inter',
-                                      height: 0.14,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                              Positioned(
-                                left: 0,
-                                top: 0,
-                                child: SizedBox(
-                                  width: 130.05,
-                                  height: 19.99,
-                                  child: Text(
-                                    'Código de alumno:\n',
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                      color: Colors.black,
-                                      fontSize: 13,
-                                      fontFamily: 'Inter',
-                                      height: 0.17,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 39.75,
-                        top: 485.07,
-                        child: Container(
-                          width: 323.55,
-                          height: 83.96,
-                          child: Stack(
-                            children: [
-                              Positioned(
-                                left: 0,
-                                top: 0,
-                                child: SizedBox(
-                                  width: 323.55,
-                                  height: 35.56,
-                                  child: Text(
-                                    'MAURO ALONSO',
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                      color: Color(0xFFFF0000),
-                                      fontSize: 40,
-                                      fontFamily: 'Oswald',
-                                      height: 0.02,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                              Positioned(
-                                left: 30.66,
-                                top: 49.39,
-                                child: SizedBox(
-                                  width: 261.17,
-                                  height: 34.57,
-                                  child: Text(
-                                    'TORRES TAMBO',
-                                    textAlign: TextAlign.center,
-                                    style: TextStyle(
-                                      color: Color(0xFFFF0000),
-                                      fontSize: 40,
-                                      fontFamily: 'Oswald',
-                                      height: 0.02,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
+  left: 10.15,
+  top: 456.43,
+  child: Container(
+    width: 381.71,
+    padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 16),
+    decoration: BoxDecoration(
+      color: Colors.white,
+      borderRadius: BorderRadius.circular(8),
+    ),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: [
+        Text(
+          'JUNIOR ANDRES',
+          style: GoogleFonts.oswald(
+            fontSize: 36,
+            color: Colors.red,
+            fontWeight: FontWeight.w500,
+          ),
+        ),
+        Text(
+          'ROLDAN BARZOLA',
+          style: GoogleFonts.oswald(
+            fontSize: 36,
+            color: Colors.red,
+            height: 0.8,
+            fontWeight: FontWeight.w500
+          ),
+        ),
+        const SizedBox(height: 16),
+
+        _infoRow('Código de alumno:', 'U202112550'),
+        const SizedBox(height: 20),
+        _infoRow('ID Banner:', 'N00703751'),
+        const SizedBox(height: 16),
+
+        Text(
+          'ARQUITECTURA',
+          style: GoogleFonts.inter(
+            fontSize: 16,
+            color: const Color(0xFF244157),
+            fontWeight: FontWeight.w700
+          ),
+        ),
+        const SizedBox(height: 10),
+        Text(
+          '📍 Campus Monterrico',
+          style: GoogleFonts.inter(
+            fontSize: 15,
+            fontWeight: FontWeight.w600
+          ),
+        ),
+      ],
+    ),
+  ),
+),
+
               Positioned(
                 left: 0,
                 top: 0,
@@ -279,134 +153,173 @@ class Mainframe extends StatelessWidget {
                   height: 362,
                   child: Stack(
                     children: [
+
+
                       Positioned(
-                        left: 114.83,
-                        top: 199.61,
-                        child: SizedBox(
-                          width: 175.52,
-                          height: 43.73,
-                          child: Text(
-                            'Martes, 02 Dec 2025',
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                              color: Color(0xFF244257),
-                              fontSize: 16,
-                              fontFamily: 'Inter',
-                              height: 0.11,
-                            ),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 100.02,
-                        top: 128.49,
-                        child: Container(
-                          width: 204.07,
-                          height: 65.19,
-                          decoration: ShapeDecoration(
-                            color: Color(0xFFE8EAF6),
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 114.83,
-                        top: 147.26,
-                        child: SizedBox(
-                          width: 205.13,
-                          height: 52.35,
-                          child: Text(
-                            '03:37:43',
-                            style: TextStyle(
-                              color: Colors.black,
-                              fontSize: 40,
-                              fontFamily: 'Inter',
-                              height: 0.02,
-                            ),
-                          ),
-                        ),
-                      ),
+  left: 0,
+  right: 0,
+  top: 130,
+  child: Center(
+    child: LiveClock(),
+  ),
+),
+
                     ],
                   ),
                 ),
               ),
               Positioned(
-                left: 0,
-                top: 0,
-                child: Container(
-                  width: 402,
-                  height: 119,
-                  child: Stack(
-                    children: [
-                      Positioned(
-                        left: 54.04,
-                        top: 50.73,
-                        child: SizedBox(
-                          width: 117.88,
-                          height: 87.45,
-                          child: Text(
-                            'TIU VIRTUAL',
-                            style: TextStyle(
-                              color: Colors.black,
-                              fontSize: 22,
-                              fontFamily: 'Oswald',
-                              height: 0.06,
-                            ),
-                          ),
-                        ),
-                      ),
-                      Positioned(
-                        left: 16,
-                        top: 44,
-                        child: Container(
-                          width: 28.82,
-                          height: 43.73,
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            mainAxisAlignment: MainAxisAlignment.center,
-                            crossAxisAlignment: CrossAxisAlignment.center,
-                            children: [
-                              Container(
-                                clipBehavior: Clip.antiAlias,
-                                decoration: ShapeDecoration(
-                                  shape: RoundedRectangleBorder(
-                                    borderRadius: BorderRadius.circular(100),
-                                  ),
-                                ),
-                                child: Row(
-                                  mainAxisSize: MainAxisSize.min,
-                                  mainAxisAlignment: MainAxisAlignment.center,
-                                  crossAxisAlignment: CrossAxisAlignment.center,
-                                  children: [
-                                    Container(
-                                      padding: const EdgeInsets.all(8),
-                                      child: Row(
-                                        mainAxisSize: MainAxisSize.min,
-                                        mainAxisAlignment: MainAxisAlignment.center,
-                                        crossAxisAlignment: CrossAxisAlignment.center,
-                                        children: [
-                                          SizedBox(
-                                            width: 24,
-                                            height: 24,
-                                          ),
-                                        ],
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
+  left: 0,
+  top: 0,
+  child: Container(
+    width: 402,
+    height: 119,
+    padding: const EdgeInsets.symmetric(horizontal: 16),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: [
+        Container(
+          width: 36,
+          height: 36,
+          decoration: const BoxDecoration(
+            color: Colors.white,
+            shape: BoxShape.circle,
+          ),
+          child: Stack(
+  alignment: Alignment.center,
+  children: [
+    const Icon(
+      Icons.arrow_back_ios_new,
+      color: Colors.red,
+      size: 18,
+    ),
+    Transform.translate(
+      offset: const Offset(0.6, 0.2),
+      child: const Icon(
+        Icons.arrow_back_ios_new,
+        color: Colors.red,
+        size: 18,
+      ),
+    ),
+    Transform.translate(
+      offset: const Offset(1.2, 0.2),
+      child: const Icon(
+        Icons.arrow_back_ios_new,
+        color: Colors.red,
+        size: 18,
+      ),
+    ),
+  ],
+),
+
+        ),
+        const SizedBox(width: 12),
+        Text(
+          'TIU VIRTUAL',
+          style: GoogleFonts.oswald(
+            fontSize: 20,
+            fontWeight: FontWeight.w500,
+            color: Colors.black,
+          ),
+        ),
+      ],
+    ),
+  ),
+)
             ],
           ),
         ),
       ],
     );
   }
+}
+
+class LiveClock extends StatefulWidget {
+  const LiveClock({super.key});
+
+  @override
+  State<LiveClock> createState() => _LiveClockState();
+
+  
+}
+
+class _LiveClockState extends State<LiveClock> {
+  late Timer _timer;
+  DateTime _now = DateTime.now();
+
+  @override
+  void initState() {
+    super.initState();
+    _timer = Timer.periodic(const Duration(seconds: 1), (_) {
+      setState(() {
+        _now = DateTime.now();
+      });
+    });
+  }
+
+  @override
+  void dispose() {
+    _timer.cancel();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final time = DateFormat('HH:mm:ss').format(_now);
+    final date = DateFormat('EEEE, dd MMM yyyy', 'es').format(_now);
+
+    return Column(
+      children: [
+        Container(
+          width: 204,
+          height: 65,
+          decoration: BoxDecoration(
+            color: const Color(0xFFDBD9FF),
+            borderRadius: BorderRadius.circular(8),
+          ),
+          alignment: Alignment.center,
+          child: Text(
+            time,
+            style: GoogleFonts.inter(
+              fontSize: 36,
+              fontWeight: FontWeight.w500,
+            ),
+          ),
+        ),
+        const SizedBox(height: 12),
+        Text(
+          date,
+          style: GoogleFonts.inter(
+            fontSize: 15,
+            color: const Color(0xFF244257),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+
+Widget _infoRow(String label, String value) {
+  return Column(
+    children: [
+      Text(
+        label,
+        style: GoogleFonts.inter(
+          fontSize: 15,
+          fontWeight: FontWeight.w500,
+          color: Colors.black,
+        ),
+      ),
+      const SizedBox(height: 4),
+      Text(
+        value,
+        style: GoogleFonts.inter(
+          fontSize: 16,
+          fontWeight: FontWeight.w700,
+          color: const Color(0xFF244157),
+        ),
+      ),
+    ],
+  );
 }
